@@ -98,7 +98,7 @@ Context에서 `key`를 통해 값을 조회한다. `key`에 해당하는 값이 
 def enhance_query(
     query: str,
     history: list[Chat]
-) -> tuple[str, list[str]]
+) -> tuple[str, list[str]]:
     """
     사용자 질문을 대화 맥락에 맞게 재구성하고, 관련 문서를 찾기에 적절한 검색어 혹은 질문을 생성.
     """
@@ -109,7 +109,7 @@ def retrieve_documents(
     queries: Ann[list[str], 1],
     max_document: Ctx[int],
     vdb: Ctx[Chorma]
-) -> list[str]
+) -> list[str]:
     """
     Vector DB에서 주어진 검색어들을 바탕으로 적절한 문서를 가져옴.
     """
@@ -119,7 +119,7 @@ def retrieve_documents(
 def do_action(
     documents: list[str],
     query: Ctx[str, K['enhance query', 0]]
-) -> str | None
+) -> str | None:
     """
     사용자의 요청을 수행하기 위해 단순 답변을 넘어 
     DB 조작, API 호출 등의 처리가 필요하다 판단되면 해당 처리를 수행하고,
