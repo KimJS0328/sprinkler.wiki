@@ -102,7 +102,6 @@ def enhance_query(
     """
     사용자 질문을 대화 맥락에 맞게 재구성하고, 관련 문서를 찾기에 적절한 검색어 혹은 질문을 생성.
     """
-    ...
     return new_query, ['quetion or search terms']
 
 @Task('retrive')
