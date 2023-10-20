@@ -43,11 +43,11 @@
 
 ```python
 @Task('task1')
-def task1(a: int, b: Ann[int], c = 4):
+def task1(a: int, b: Ann[int], c = 4) -> tuple:
     return a, b, c
 
 @Task('task2')
-def task2(a: Ann[int, 1]):
+def task2(a: Ann[int, 1]) -> int:
     return a ** 2
 
 # 사용자가 직접 호출했으니, 일반적인 함수 호출과 동일한 규칙을 따른다.
