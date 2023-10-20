@@ -98,7 +98,7 @@ Context에서 `key`를 통해 값을 조회한다. `key`에 해당하는 값이 
 def enhance_query(
     query: str,
     history: list[Chat]
-) -> tuple[query, list[str]]
+) -> tuple[str, list[str]]
     """
     사용자 질문을 대화 맥락에 맞게 재구성하고, 관련 문서를 찾기에 적절한 검색어 혹은 질문을 생성.
     """
