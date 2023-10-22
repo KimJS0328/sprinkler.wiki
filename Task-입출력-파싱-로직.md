@@ -29,7 +29,7 @@
 
 사용자가 `run` 인터페이스를 통해 직접 호출하는 것은 가장 처음으로 마주하는 `Task`의 함수를 직접 호출하는 것과 같다. 이 경우에는 `key`가 전혀 사용되지 않는다. 
 
-`Group`의 경우, 각 멤버 `Runnable`이 `Group`의 파라미터인 것처럼 취급하여 argument를 할당한다. 즉, positional argument는 `Group`에 추가된 순서대로 각 member에게 할당되고, 각 멤버의 `id`를 키워드로 넘겨진 keyword argument는 해당 멤버에게 직접 할당된다.
+`Group`의 경우, 각 멤버의 `id`를 키워드로 넘겨진 keyword argument로 해당 멤버에게 입력을 직접 할당한다.
 
 #### 이전 `Runnable`의 결과를 파싱하는 방법
 
