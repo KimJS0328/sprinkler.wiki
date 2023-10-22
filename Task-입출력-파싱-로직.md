@@ -59,7 +59,7 @@ pipe = Pipeline.add(
     Group('group').add(task1),
     task2
 )
-pipe.run((1,2))
+pipe.run(task1=(1,2))
 '''
 1. 첫번째 인자인 튜플 (1,2)가 'group'의 첫번째 멤버인 task1에 할당된다.
 2. 튜플은 [] 연산자를 지원하므로, 객체가 [] 연산자를 지원하는 경우의 규칙을 적용한다.
@@ -118,7 +118,7 @@ def retrieve_documents(
 @Task('action')
 def do_action(
     documents: list[str],
-    query: Ctx[str, K['enhance query', 0]]
+    query: Ctx[str, K('enhance query', 0)]
 ) -> str | None:
     """
     사용자의 요청을 수행하기 위해 단순 답변을 넘어 
@@ -131,7 +131,7 @@ def do_action(
 @Task('qa')
 def answer(
     documents: list[str],
-    query: Ctx[str, K['enhance query', 0]]
+    query: Ctx[str, K('enhance query', 0)]
 ) -> str | None:
     """
     주어진 문서와 사용자 질문을 토대로 적절한 답변을 생성한다.
