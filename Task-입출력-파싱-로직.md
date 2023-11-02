@@ -141,10 +141,10 @@ def answer(
 
 chatbot = Pipeline('chatbot').add(
     enhance_query,
-    retrieve_documents,
+    retrieve,
     Group('response').add(
-        do_action,
-        answer
+        qa,
+        action
     )
 )
 
