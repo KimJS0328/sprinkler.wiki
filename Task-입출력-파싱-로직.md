@@ -108,7 +108,7 @@ def enhance_query(
 def retrieve_documents(
     queries: Ann[list[str], 1],
     max_document: Ctx[int],
-    vdb: Ctx[Chorma]
+    vdb: Ctx[VectorDB]
 ) -> list[str]:
     """
     Vector DB에서 주어진 검색어들을 바탕으로 적절한 문서를 가져옴.
